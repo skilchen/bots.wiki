@@ -1,4 +1,4 @@
-Note: the [tutorial](StartMyFirstPlugin.md) contains some detailed
+Note: the [tutorial](StartMyFirstPlugin) contains some detailed
 information and screen-shots of bots-monitor!
 
 ## Menu in bots-monitor
