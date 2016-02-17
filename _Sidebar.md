@@ -1,3 +1,4 @@
+[[Home]]
 -   [Get started with bots](StartIntroduction.md)
     -   [Installation](StartInstallProcedure.md)
         -   [Installation windows](StartInstallWindows.md)
