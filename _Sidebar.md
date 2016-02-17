@@ -1,3 +1,4 @@
+[[Home]]
 -   [Get started with bots](StartIntroduction)
     -   [Installation](StartInstallProcedure)
         -   [Installation windows](StartInstallWindows)
