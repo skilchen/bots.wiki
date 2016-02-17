@@ -8,8 +8,8 @@ Needed for a translation:
 
 1. 	Translation rule in _bots-monitor-\>Configuration-\>Translations_; see the screen shot
 	below. 
-1. 	[Grammar](GrammarsIntroduction.md) for incoming message. 
-1.	[Grammar](GrammarsIntroduction.md) for outgoing message. 
+1. 	[Grammar](GrammarsIntroduction) for incoming message. 
+1.	[Grammar](GrammarsIntroduction) for outgoing message. 
 1. 	Mapping script that for converting incoming message to outgoing message.
 
 > *Screenshot of configured translations-rules*

@@ -18,12 +18,12 @@ To handle these problems bots has some features called
 
 Configuration change management in bots has 2 aspects:
 
-1.  Use [tools](UsefulTools.md#Compare_and_merge) for:
+1.  Use [tools](UsefulTools#Compare_and_merge) for:
     -   Comparing differences in configuration of environments
     -   Pushing the changes from test-\>production environment in a
         controlled, automated way
 
-2.  Use of [isolated acceptance test](DeploymentAcceptance.md) to:
+2.  Use of [isolated acceptance test](DeploymentAcceptance) to:
     -   check if acceptance test runs OK in test
     -   check if acceptance test runs OK in production
     -   make the test-environment (very) equal to production-environment
@@ -31,5 +31,5 @@ Configuration change management in bots has 2 aspects:
 Configuration change management works best if both aspects are
 combined!
 
-See [receipe](DeploymentAutopush.md) for this!
+See [receipe](DeploymentAutopush) for this!
 

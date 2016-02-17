@@ -51,7 +51,7 @@ configured correct.
         negative rules. Eg: send 997 for all incoming x12-files in a
         route, and exclude partner XXX.
 
-3.  use a [composite route](RoutesComposite.md) to send the
+3.  use a [composite route](RoutesComposite) to send the
     confirmations to the right destination.
 
 ### Ask confirmation
@@ -86,7 +86,7 @@ for a typical X12 message e.g. 850. Once that is working correctly,
 confirmations can be configured for the route. Bots will now generate a
 997 message for each 850 recipient. Notice that the 997 is in the same
 Route as the 850. Probably you will want the 997 to go back out to the
-partner that sent the 850. Use a [composite route](RoutesComposite.md)
+partner that sent the 850. Use a [composite route](RoutesComposite)
 for this.
 
 Tell bots to send confirmations (997 message) in

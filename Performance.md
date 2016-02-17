@@ -16,7 +16,7 @@
     does extended checking of mpath's, use this during development
     only.
 3.  (bots \>= 3.0) Schedule bots-engine via the [job queue
-    server](Jobqueue.md).
+    server](Jobqueue).
 4.  For xml: check if the c-version of python's elementtree is installed
     and used.
 5.  Enough memory is important for performance: disk-memory swapping is
@@ -30,12 +30,12 @@
 
 ### Strategy for bigger edi volumes
 
-1.  Best strategy is to [schedule](DeploymentEngine.md) bots-engine more
+1.  Best strategy is to [schedule](DeploymentEngine) bots-engine more
     often.
 2.  (bots \>= 3.0) Schedule bots-engine via the [job queue
-    server](Jobqueue.md).
+    server](Jobqueue).
 3.  Routes can be [scheduled
-    independently](DeploymentEngineOverview.md).
+    independently](DeploymentEngineOverview).
 4.  Set-up good scheduling, keeping volumes in mind.
     -   edi in the real world has often large peaks.
     -   some edi transactions are time critical (eg orders), others not

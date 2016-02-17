@@ -23,7 +23,7 @@ There are 3 types of communication scripts:
 
 1.  small user exits: at certain places in normal communication a user
     script is called. Examples of 
-    [small user exits](CommunicationScriptsExample.md)
+    [small user exits](CommunicationScriptsExample)
 
 2.  subclass: take-over of (parts of) communication script: user script
     subclasses existing communication type.
@@ -31,5 +31,5 @@ There are 3 types of communication scripts:
 3.  communication type 'communicationscript'. Bots tries to do the
     bots-handling of files, you provide the communication details. Examples
     of [communication type
-    'communicationscript'](CommunicationScriptsType.md)
+    'communicationscript'](CommunicationScriptsType)
 

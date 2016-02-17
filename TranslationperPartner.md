@@ -29,7 +29,7 @@ Configure this like:
 
 Often there are lots of similarities between the mappings - the 'many
 similar yet different mappings' problems. This can be [handled in
-bots](TranslationperPartnerExtended.md)
+bots](TranslationperPartnerExtended)
 in a nice way.
 
 

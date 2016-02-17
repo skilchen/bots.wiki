@@ -5,7 +5,7 @@ Purpose of the bots jobqueue is to enable better scheduling of bots engine:
 -	ensures only a single bots-engine runs at any time. 
 -	no engine runs are lost/discarded.
 -	next engine run is started as soon as previous run has ended. Use of the
-	job queue is optional, but is recommended if [scheduling bots-engine](DeploymentEngine.md).
+	job queue is optional, but is recommended if [scheduling bots-engine](DeploymentEngine).
 
 Details: 
 
@@ -21,7 +21,7 @@ Details:
 -	When using Bots monitor run-menu the job queue will be used if enabled in 
 	bots.ini; jobs are added with default priority of 5. 
 -	In production you'll probably want  to run bots-jobqueueserver as a 
-	[daemon process/service](DaemonProcesses.md). 
+	[daemon process/service](DaemonProcesses). 
 -	Full command-line usage instructions for bots-job2queue.py and 
 	bots-jobqueueserver.py when started up with '--help' 
 -	The bots job queue server does 3 things 
@@ -32,7 +32,7 @@ Details:
 
 ### Starting with the job queue
 
-1.  First, enabled in [bots.ini](StartConfigurationFiles.md) (jobqueue
+1.  First, enabled in [bots.ini](StartConfigurationFiles) (jobqueue
     section, enabled = True).
 2.  Start the bots-jobqueueserver. Command-line:
     ` bots-jobqueueserver.py `

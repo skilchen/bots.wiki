@@ -37,7 +37,7 @@ matches if the lookup is not unique, only one is returned.
 
 ### Notes
 
--	In bots\<3.0 this was possible using [code conversion](MappingCcode.md).
+-	In bots\<3.0 this was possible using [code conversion](MappingCcode).
 	But this could lead to situations where partners where both in
 	*bots-monitor-\>Configuration-\>Partners & groups* and in code
 	conversions.

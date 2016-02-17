@@ -5,7 +5,7 @@ Runs on windows, linux, OSX, unix.
 
 This site contains:
 
--	[bots documentation wiki](StartIntroduction.md).
+-	[bots documentation wiki](StartIntroduction).
 -	source repository.
 -	issues: list of changes, bugs and enhancements.
 

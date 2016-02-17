@@ -45,7 +45,7 @@ Example of a more elaborate structure:
     -   MAX: maximum number of occurrences.
     -   LEVEL (optional): indicate nested record. The nested records are
         in a list of records.
-    -   [QUERIES](GrammarsStructure.md#QUERIES) (optional)
+    -   [QUERIES](GrammarsStructure#QUERIES) (optional)
     -   SUBTRANSLATION (optional). Very advanced. Purpose: identify
         separate messages within within a standard envelope.
 

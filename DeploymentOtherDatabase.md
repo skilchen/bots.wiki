@@ -6,9 +6,9 @@ Backgrond information:
 -   Bots always uses utf-8 in the database communication. 
 -   Database tables are installed using django-machinery. See django docs. 
 -   After installation, you may want to [migrate some
-	data](MigrateDatabase.md). 
+	data](MigrateDatabase). 
 -   You might have to manually add a database
-	trigger if using [persist functions](MappingPersist.md).
+	trigger if using [persist functions](MappingPersist).
 
 ### PostgreSQL
 

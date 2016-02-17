@@ -18,5 +18,5 @@ There may be other communication, for example business process/contracts may dic
 -   Supplier sends supplier-initiated change request to buyer/customer via EDI
 -   Buyer receives change request and implement or rejects changes
 -   Supplier ships material
--   Supplier sends an [Advance Ship Notice](TutorialAdvanceShipNotice.md) (shipping manifest) via EDI
+-   Supplier sends an [Advance Ship Notice](TutorialAdvanceShipNotice) (shipping manifest) via EDI
 -   Supplier sends invoice via EDI

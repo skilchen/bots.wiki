@@ -7,7 +7,7 @@
 -	In order to run the routes in a plugin you first have to
 	activate the routes. 
 	There are useful plugins on [the bots sourceforge site](http://sourceforge.net/projects/bots/files/plugins/). 
--	[Documentation](PluginList.md) for these plugins. Note: grammars for
+-	[Documentation](PluginList) for these plugins. Note: grammars for
 	edifact and x12 are NOT plugins, and can not be installed.
 
 ### For what is a bots plugin useful?
@@ -23,5 +23,5 @@
     minor versions).
 
 Note that all bots 3.0.0 plugins are suited to use in [acceptance test
-mode](DeploymentAcceptance.md).
+mode](DeploymentAcceptance).
 

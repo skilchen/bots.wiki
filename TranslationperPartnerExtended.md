@@ -11,7 +11,7 @@ A nice approach is:
 1.  create a default mapping.
 2.  for some partners you can use the default mapping, for others use [a
     partner specific
-    translation](TranslationperPartner.md)
+    translation](TranslationperPartner)
 3.  the partner-specific mappings import the default mapping and builds
     upon that (additional pre- or post-mapping).
      Note: plugin 'demo\_partnerdependent' at [the bots sourceforge

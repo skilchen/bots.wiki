@@ -5,7 +5,7 @@ site](http://sourceforge.net/projects/bots/files/plugins/)
 
 -	my\_first\_plugin 
 	- 	This plugin is used in the the
-		[tutorial](StartMyFirstPlugin.md). 
+		[tutorial](StartMyFirstPlugin). 
 	-	edifact ORDERS to fixed records. 
 -	edifact2xml\_ordersdesadvinvoice 
 	-	The most used edifact messages in one package. 

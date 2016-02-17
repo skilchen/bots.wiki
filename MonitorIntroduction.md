@@ -1,4 +1,4 @@
-Note: the [tutorial](StartMyFirstPlugin.md) contains some detailed
+Note: the [tutorial](StartMyFirstPlugin) contains some detailed
 information and screen-shots of bots-monitor!
 
 ## Menu in bots-monitor
@@ -9,7 +9,7 @@ information and screen-shots of bots-monitor!
     -   document: view status of business document. An edi file can
         contain multiple documents (eg orders). In this view are the
         results of the separate business documents. See [setting
-        document views](ConfigurationBotskey.md)
+        document views](ConfigurationBotskey)
     -   outgoing: view outgoing files and results
     -   process errors: view process errors; mostly these will be
         communication errors.
@@ -19,13 +19,13 @@ information and screen-shots of bots-monitor!
     -   document: view status of business document. An edi file can
         contain multiple documents (eg orders). In this view are the
         results of the separate business documents. See [setting
-        document views](ConfigurationBotskey.md)
+        document views](ConfigurationBotskey)
     -   outgoing: view outgoing files and results
     -   process errors: view process errors; mostly these will be
         communication errors.
     -   confirmations: view the results of confirmations you wanted and
         confirmation you gave. See [setup
-        confirmations](Confirmations.md)
+        confirmations](Confirmations)
 4.  Select: use criteria like date/time to view results you want to see
     like eg editype edifact or x12.
     -   Note: select screens can also be used using 'select' button in
@@ -53,5 +53,5 @@ information and screen-shots of bots-monitor!
 	forwards to see the processing steps of the file.
 -	Might be handy to use tabbed browsing.
 -	Bots uses user rights (viewers, administrators and superuser). See
-	[setting user rights](UserSecurity.md)
+	[setting user rights](UserSecurity)
 

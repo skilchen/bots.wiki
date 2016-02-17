@@ -1,10 +1,10 @@
 ## First steps
 
-1. 	Install bots: [Installation](StartInstallProcedure.md) 
-1. 	Get bots running: [Get bots running](StartGetBotsRunning.md) 
-1. 	Get your first configuration running: [Tutorial](StartMyFirstPlugin.md) 
+1. 	Install bots: [Installation](StartInstallProcedure) 
+1. 	Get bots running: [Get bots running](StartGetBotsRunning) 
+1. 	Get your first configuration running: [Tutorial](StartMyFirstPlugin) 
 	After that: check out some
-	[plugins](PluginIntroduction.md).
+	[plugins](PluginIntroduction).
 
 ### Other info on bots
 

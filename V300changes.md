@@ -28,7 +28,7 @@
 -   Set max file-size in translations (value can be changed in bots.ini). Very big edi files take a long time to process.
 -   Improve: engine now runs all routes if not new (unless routes have been specified as parameters).
 
-### Configuration change management [see wiki](DeploymentEnv.md)
+### Configuration change management [see wiki](DeploymentEnv)
 -   Use tools to push changes test-> production
     -   Via GUI: write database configuration to usersys in order to compare environments.
     -   Via GUI: read the changed database configuration in usersys after pushing changes

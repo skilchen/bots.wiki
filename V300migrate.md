@@ -3,7 +3,7 @@
 ### Introduction
 
 Version 3.0 is a bigger update for bots, view [all
-changes](Migrate300.md\#List\_of\_Changes). 
+changes](Migrate300\#List\_of\_Changes). 
 
 Overview: 
 
@@ -96,7 +96,7 @@ the 64-bits versions of python and bots.
 	-   for libraries: check you use at least django 1.3
 
 3.	do a fresh install: see [installation
-	procedure](StartInstallProcedure.md)
+	procedure](StartInstallProcedure)
 
 4. 	copy old data to new installation.
 	-   in /usr/local/lib/python2.7/dist-packages new bots-directory is

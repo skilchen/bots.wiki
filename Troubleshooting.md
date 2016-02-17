@@ -1,8 +1,8 @@
 ## Troubleshooting FAQ 
 
 Answers to common problems in bots..."traps for new players". See also: 
-- 	[Installation FAQ](StartInstallProcedure.md#Installation%20FAQ) 
-- 	[Get Bots Running FAQ](StartGetBotsRunning.md#FAQ)
+- 	[Installation FAQ](StartInstallProcedure#Installation%20FAQ) 
+- 	[Get Bots Running FAQ](StartGetBotsRunning#FAQ)
 
 **Files get "stuck"**  
 *Background*:  
@@ -12,7 +12,7 @@ input did not lead to output.
 Somehow the setup you made is not OK. Files go in, but nothing comes
 out.  
 Often this is the problem: Have you put any
-[filtering](RoutesComposite.md) on the output of your route? (under
+[filtering](RoutesComposite) on the output of your route? (under
 'Filtering for outchannel' in the route configuration).  
 Filtering allows you send only particular files via an out-channel; but
 a file that does not match one of the filters will end up "stuck"
@@ -31,7 +31,7 @@ Requested operation is not supported."**
 It appears that some sftp severs do not support append mode
 (bots default mode). In this case include {overwrite} in the channel
 filename specification to force write mode. See
-[here](Filenames.md#Output_filenames)
+[here](Filenames#Output_filenames)
 for output filename formatting.
 
 **Incoming files can be seen but are not picked up by Bots
@@ -41,7 +41,7 @@ This is usually a permission problem. Remember that if you
 are running Bots Engine as a daemon/service it may be running under a
 system user account. Make sure the user has rights to the folder/files,
 or run the engine with a special user account that does have the
-required rights. It is best to use the [Jobqueue](Jobqueue.md) so that
+required rights. It is best to use the [Jobqueue](Jobqueue) so that
 engine runs started from the GUI also run under the special user
 account.
 
@@ -81,7 +81,7 @@ inn.getloop**
 *Answer:*  
 This may occur with incoming files that have only one record
 format. Even if the whole file is one edi message, you need to use
-[nextmessageblock](GrammarsNextmessageblock.md)
+[nextmessageblock](GrammarsNextmessageblock)
 in your incoming grammar.  
 
 **error\_perm: 502 Command not implemented.**  

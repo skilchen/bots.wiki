@@ -6,12 +6,12 @@ Routescripts are python programs.
 There are 2 types of routescripts:
 
 1.  User exits: at certain points in a route, bots calls your user exit.
-    See [overview of exit points](RouteScriptsOverviewExits.md). Most
+    See [overview of exit points](RouteScriptsOverviewExits). Most
     common usage is 'pre-processing' an edi file, see
-    [recipes](RouteScriptsExample.md).
+    [recipes](RouteScriptsExample).
 2.  Your script takes over the whole route. This is done by using
     function *main()* in your routescript. See
-    [Example](RouteScriptsExampleWholeRoute.md).
+    [Example](RouteScriptsExampleWholeRoute).
 
  **How to set up a route-script:**
 

@@ -24,5 +24,5 @@ Configure this:
     restarting is annoying.).
 
 Note: Email notifications are not sent while running [acceptance
-tests](DeploymentAcceptance.md).
+tests](DeploymentAcceptance).
 

@@ -25,19 +25,19 @@ How the input values for the look-up are determined:
 3.  frompartner can be:
     -   configured in the route
     -   determined by the grammar using
-        [QUERIES](GrammarsStructure.md#QUERIES)
+        [QUERIES](GrammarsStructure#QUERIES)
 
 4.  topartner can be:
     -   configured in the route
     -   determined by the grammar using
-        [QUERIES](GrammarsStructure.md#QUERIES)
+        [QUERIES](GrammarsStructure#QUERIES)
 
 5.  alt can be:
     -   configured in the route
     -   determined by the grammar using
-        [QUERIES](GrammarsStructure.md#QUERIES)
+        [QUERIES](GrammarsStructure#QUERIES)
     -   set by mapping script in a [chained
-        translation](TranslationAlt.md)
+        translation](TranslationAlt)
 
 
  Notes:

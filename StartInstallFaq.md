@@ -4,7 +4,7 @@
     -   Probably a rights problem - you'll have to have administrator rights in order to do a proper install.
     -   Right click the installer program, and choose 'Run as Administrator'.
     -   Bots works on Vista/7/8!
-    -   sometimes the shortcut is not installed in the menu, and you will have to make this manually. See [StartGetBotsRunning](StartGetBotsRunning.md)
+    -   sometimes the shortcut is not installed in the menu, and you will have to make this manually. See [StartGetBotsRunning](StartGetBotsRunning)
 -   Does bots have edifact and x12 messages installed out-of-the-box?
     -   No. But this can be downloaded on the [sourceforge site](https://sourceforge.net/projects/bots/files) either as part of a working configuration (plugin) of separate (grammars).
 -   Bots is not working on linux - rights problems.

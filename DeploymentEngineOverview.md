@@ -2,13 +2,13 @@
 
 1.	Run automatic or manual 
 	- 	Manual runs by using the 'run' options in the menu. 
-    -	[Schedule](DeploymentEngine.md) 
-    -	Use the [directory monitor/watcher](DirMonitor.md) 
+    -	[Schedule](DeploymentEngine) 
+    -	Use the [directory monitor/watcher](DirMonitor) 
     -	This can be combined; eg 
     	-	schedule 'new' every 15minutes 
         -	manually 'rereceive' and 'resend' 
         
-1. 	Direct or via [jobqueue-server](Jobqueue.md) 
+1. 	Direct or via [jobqueue-server](Jobqueue) 
 1. 	Specify the routes to run: 
 	-	Run all routes. Default way of running (nothing specified). 
     -	Run all routes with excludes. Indicate in route if routes ought not to 

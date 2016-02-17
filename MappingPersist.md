@@ -17,7 +17,7 @@ Details:
 -	You can store and retrieve 'any' python data (python pickle is used). 
 -	bots < 3.0: storage size (per item) is limited to 1024
 	positions; bots \>= 3.0: unlimited. 
--	Parameter 'maxdayspersist' in [bots.ini](StartConfigurationFiles.md) 
+-	Parameter 'maxdayspersist' in [bots.ini](StartConfigurationFiles) 
 	controls how long the values are kept in bots. This is done using a 
     timestamp for the persisted data. However, the timestamp is not updated 
     if you update the information in the persist database. 

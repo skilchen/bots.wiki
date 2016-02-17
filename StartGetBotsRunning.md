@@ -5,7 +5,7 @@
     - 	Bots-monitor can be accessed from all workstations in your LAN. 
     - 	Warning: out-of-the-box bots-monitor uses plain HTTP and is not secure. Advised is either: 
       	* 	do not use bots-monitor over a public network (such as Internet) 
-      	* 	secure the connection using [HTTPS/SSL](DeploymentHttps.md). 
+      	* 	secure the connection using [HTTPS/SSL](DeploymentHttps). 
 1.  Bots-webserver: program that serves web pages to bots-monitor. The bots-webserver has to run in order to use bots-monitor. 
 1.  Bots-engine: this program does the actual edi communication and translation. 
     - 	Bots-engine does the communications and translations (of eg edifact or x12). 
@@ -22,7 +22,7 @@
     -   (Windows, python 2.7) go to command line and:
         ` c:\python27\python c:\python27\Scripts\bots-webserver.py `
 2.  Bots-webserver should stay running (and not disappear). If not, see
-    [Start-up FAQ](StartGetBotsRunning.md#FAQ).
+    [Start-up FAQ](StartGetBotsRunning#FAQ).
 3.  View using your Internet browser
     -   When bots-webserver runs on the same computer, use address:
         `http://localhost:8080`
@@ -48,7 +48,7 @@ There are several ways to start bots-engine:
 
 The results of what bots-engine has done can be viewed in the bots-monitor. 
 Note: if you did not configure of bots to do something, the bots-engine
-will run but will not do much. To get bots to do something see [Tutorial](/StartMyFirstPlugin.md).
+will run but will not do much. To get bots to do something see [Tutorial](/StartMyFirstPlugin).
 
 
 ### FAQ
@@ -75,5 +75,5 @@ Can I run multiple instances of bots-engine in parallel?
 
 No, this is not possible.
 
-Instead bots \>= 3.0 has better control of running the engine: [jobqueue-server](Jobqueue.md).
+Instead bots \>= 3.0 has better control of running the engine: [jobqueue-server](Jobqueue).
 

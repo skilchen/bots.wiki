@@ -15,12 +15,12 @@ file format.
 
 Assumed is:
 
-1.  You've installed bots, see [installation](StartInstallProcedure.md)
+1.  You've installed bots, see [installation](StartInstallProcedure)
 2.  You've managed to get bots-monitor running, see [get bots
-    running](StartGetBotsRunning.md).
+    running](StartGetBotsRunning).
 
 Now download and install plugin 'my\_first\_plugin'.  
-Instructions for installing a plugin are [here](PluginInstall.md).  
+Instructions for installing a plugin are [here](PluginInstall).  
 The plugin can be downloaded from [the bots sourceforge
 site](http://sourceforge.net/projects/bots/files/plugins/).
 
@@ -66,9 +66,9 @@ them. So you can run it over and over again.
 ### More
 
 -   Screenshots and information about [viewing the
-    results](StartMyFirstPluginResults.md).
+    results](StartMyFirstPluginResults).
 -   Walk through the configuration in this plugin is
-    [here](StartMyFirstPluginSetup.md).
+    [here](StartMyFirstPluginSetup).
 -   A more detailed explanation about the 'run' and what happens in a
-    run is [here](StartMyFirstPluginDepth.md).
+    run is [here](StartMyFirstPluginDepth).
 
