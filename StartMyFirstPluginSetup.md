@@ -41,17 +41,17 @@ To view the translations configured:
 *bots-monitor-\>Configuration-\>Translations*  
 This will look like:  
 ![](StartTranslations.png) There is
-one [translation](TranslationIntroduction.md) configured.  
+one [translation](TranslationIntroduction) configured.  
 This translation translates edi messages of editype `edifact` and
 messagetype `ORDERSD96AUNEAN008` using mappingscript
 `myfirstscriptordersedi2fixed` to edi messages of editype `fixed` and
 messagetype `ordersfixed`.  
 
-Each messagetype has a [grammar](GrammarsIntroduction.md) which
+Each messagetype has a [grammar](GrammarsIntroduction) which
 describes the message: records, fields, formats. The grammar is a file;
 you can find it in:  
 *C:\\Python27\\Lib\\site-packages\\bots\\usersys\\grammars\\fixed*  
-The [mapping](MappingIntroduction.md) script does the actual
+The [mapping](MappingIntroduction) script does the actual
 translation; basically it gets data from the incoming message and puts
 the data in the outgoing message.  
 The mapping script is a file; you can find it in:  

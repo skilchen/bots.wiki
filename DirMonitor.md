@@ -8,10 +8,10 @@ files that only arrive occasionally and at random times.
 
 ### Prerequisites
 
-Directory monitor uses the [job queue](Jobqueue.md).  
-Monitoring must be configured in [bots.ini](StartConfigurationFiles.md)
+Directory monitor uses the [job queue](Jobqueue).  
+Monitoring must be configured in [bots.ini](StartConfigurationFiles)
 (dirmonitorX sections)  
-Directory monitor [daemon process](DaemonProcesses.md) must be started 
+Directory monitor [daemon process](DaemonProcesses) must be started 
 (bots-dirmonitor.py)  
 
 

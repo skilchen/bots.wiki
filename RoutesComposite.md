@@ -14,7 +14,7 @@ Best way to use this is to have each route-part do one thing; either:
 -   fetch incoming files; you can fetch files from multiple sources
 -   translate (typically once per route)
 -   send outgoing files to different destinations/partners using
-    [filtering](RoutesComposite.md#Filtering) It is advised to set up
+    [filtering](RoutesComposite#Filtering) It is advised to set up
     composite routes this way (using at least 3 route-parts).
 
 ### Use cases
@@ -40,7 +40,7 @@ This plugin has one composite route consisting of:
 -   2 input parts
 -   translate part
 -   3 output parts, using filtering
-    Detailled description [here](PluginList.md)
+    Detailled description [here](PluginList)
 
 
 ### Filtering for different outchannels

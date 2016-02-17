@@ -18,9 +18,9 @@ Route are configured in *bots-monitor-\>Configuration-\>Routes*.
 -   the route itself in *bots-monitor-\>Configuration-\>Routes*.
 -   an in-channel for incoming edi files.
 -   an out-channel for outgoing edi files.
--   the [translation](TranslationIntroduction.md).
+-   the [translation](TranslationIntroduction).
 
 The route above is a simple route; files come from one source, there is
 one translation, one destination.  
-More options are possible using [composite routes](RoutesComposite.md)
+More options are possible using [composite routes](RoutesComposite)
 

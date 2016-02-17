@@ -7,7 +7,7 @@ Best understood by looking at this schema:
 Step-by-step:
 
 1.	The edi file is lexed and parsed using the
-	[grammar](GrammarsIntroduction.md).
+	[grammar](GrammarsIntroduction).
 
 2.	The message is transformed into a tree structure. This is similar to the
 	use of DOM in xml. Advantages:
@@ -20,16 +20,16 @@ Step-by-step:
 	-   Counting: eg. count number of lines, total amounts etc
 	-   Access the data you already written in the tree
 
-[Split](ConfigurationSplit.md) the edi file into separate messages (eg
+[Split](ConfigurationSplit) the edi file into separate messages (eg
 one edi file can contain multiple orders).
 
-Find the [right translation](TranslationRules.md) for message.
+Find the [right translation](TranslationRules) for message.
 
-Run the [mapping script](MappingIntroduction.md) for message.
+Run the [mapping script](MappingIntroduction) for message.
 
 Serialize the outmessage-tree to file. This is checked and formatted
-according to the [grammar](GrammarsIntroduction.md) of the outgoing
+according to the [grammar](GrammarsIntroduction) of the outgoing
 message.
 
-Outgoing messages are [enveloped and/or merged](ConfigurationMerge.md).
+Outgoing messages are [enveloped and/or merged](ConfigurationMerge).
 

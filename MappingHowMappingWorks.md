@@ -60,7 +60,7 @@ More about mpath:
     to outgoing message. This is used in the combined
     out.put(...inn.get(...)...)-statements.
      Detailed information about get, getloop, put, putloop is
-    [here](MappingFunction.md#Get:_retrieve_data_from_message)
+    [here](MappingFunction#Get:_retrieve_data_from_message)
 
 
 **Never** do this (use 2 inn.get's in one out.put):

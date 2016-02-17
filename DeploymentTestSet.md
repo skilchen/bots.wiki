@@ -2,7 +2,7 @@
 
 When you do changes in your edi environment, you want to know that every 
 'ran as before'. What can be helpful for this is to use a 
-[isolated acceptance test](DeploymentAcceptance.md) for this.
+[isolated acceptance test](DeploymentAcceptance) for this.
 
 This is easy to demonstrate:
 

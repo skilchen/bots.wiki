@@ -101,10 +101,10 @@ directories!
   Default setting is False. New in version 3.0.
 
 - user scripting for archive path. See
-  [communicationscript](ChannelsScripting.md). Note: please archive within
+  [communicationscript](ChannelsScripting). Note: please archive within
   the archive path as set in channel, else the cleanup routines for
   parameter `maxdaysarchive` will not function.
 
 - user scripting for name of archive file. See
-  [communicationscript](ChannelsScripting.md).
+  [communicationscript](ChannelsScripting).
 

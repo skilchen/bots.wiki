@@ -42,15 +42,15 @@ Version 2.2.0 is upward compatible with previous versions in 2.`*`.`*`-series:
 
 ### Compatibility problems
 
-1.  when upgrading from 2.0.`*` see [migration to 2.1.0](Migrate210.md)
+1.  when upgrading from 2.0.`*` see [migration to 2.1.0](Migrate210)
 1.  as mentioned above: new line has to be added in settings.py in TEMPLATE\_CONTEXT\_PROCESSORS
 
 ### Deprecated 
-1.  django 1.1.`*`; use django > 1.2.0, see for [instructions](MigrateDjango.md)
+1.  django 1.1.`*`; use django > 1.2.0, see for [instructions](MigrateDjango)
 1.  editype: database (=database connector with SQLalchemy). Use editype db; if wished you can use SQLalchemy in this new database connector.
 1.  code conversion via file (in bots/usersys/codeconversions). Use codeconversion via ccode table: better, faster, more flexible.
 1.  editype template (with library 'kid'); use editype template-html (with library Genshi) instead. 
-    Genshi is quite simular to kid, see for [instructions](MigrateKidGenshi.md)
+    Genshi is quite simular to kid, see for [instructions](MigrateKidGenshi)
 1.  communication via intercommit (type intercommit). If needed, a plugin can be provided.
 
 ### Changes in bots.ini

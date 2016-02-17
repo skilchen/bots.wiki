@@ -76,5 +76,5 @@ and deactivate the environments as needed. You can use in combination
 with method 1 to have "config environments within python environments".
 
 Mike has just started testing this method and will add
-[details](DeploymentMultipleEnvironmentsVirtual.md) soon...
+[details](DeploymentMultipleEnvironmentsVirtual) soon...
 

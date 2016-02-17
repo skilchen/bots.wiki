@@ -7,11 +7,11 @@
 
 -   Bots-engine does not run concurrently (in parallel). If a previous
     run is still in progress, a new run will not start. From version 3.0
-    onwards, Bots includes an optional [job queue server](Jobqueue.md)
+    onwards, Bots includes an optional [job queue server](Jobqueue)
     to use when scheduling Bots engine. Using this is recommended, to
     prevent discarding runs that overlap.
 -   Strong advice: when scheduling bots-engine, activate the sending of
-    automatic [email-reports for errors](DeploymentErrorReports.md).
+    automatic [email-reports for errors](DeploymentErrorReports).
 
 
 ### Possible scheduling scenarios
@@ -50,7 +50,7 @@
 
 ### My Setup (Mike)
 
-I am using Windows task scheduler and Bots [job queue](Jobqueue.md) is
+I am using Windows task scheduler and Bots [job queue](Jobqueue) is
 enabled. I have five scheduled tasks:
 
 1.  Bots-engine (every 5 minutes, 24x7)

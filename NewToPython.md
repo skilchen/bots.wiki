@@ -10,11 +10,11 @@
 -   Python does not use curly braces ('{...}') or 'BEGIN...END' for functions, loops etc. Python uses 
     'indentation' instead. Some people love it, some hate it. For me: this is what I always did with all 
     programming languages; now everybody uses the same layout ;-))
--   Links to more learning about python are in the [page with external links](Links.md)
+-   Links to more learning about python are in the [page with external links](Links)
 
 
 ### Tips
-1.  Use a good text editor. This is VERY important. It saves you a lot of time. See [in tools page](UsefulTools.md). Three main reasons:
+1.  Use a good text editor. This is VERY important. It saves you a lot of time. See [in tools page](UsefulTools). Three main reasons:
     -   a good editor has a feature called 'syntax highlighting'. This makes it is lot easier to work with eg mapping scripts.
     -   a good editor can do a python syntax check on the python source file (a check if it is valid python). This will point 
         you directly to any errors you made.
@@ -35,8 +35,8 @@
 
 ### Installing extra libraries/dependencies
 
--   For linux lots of [information about installing libraries is here](StartInstalllinux.md). Think this is also useful for windows.
--   A advanced method is [using virtualenv](DeploymentMultipleEnvironmentsVirtual.md)
+-   For linux lots of [information about installing libraries is here](StartInstalllinux). Think this is also useful for windows.
+-   A advanced method is [using virtualenv](DeploymentMultipleEnvironmentsVirtual)
 
 ### Feedback
 

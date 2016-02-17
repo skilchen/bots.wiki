@@ -28,7 +28,7 @@ merging in Bots.
     separate files.
 -   Incoming edi-files are being fed to the mapping-script as messages.
     This is done by 'nextmessage' in the grammar syntax, see
-    [Nextmessage](GrammarsNextmessage.md).
+    [Nextmessage](GrammarsNextmessage).
 -   Spit within a mapping script. Think of eg splitting up a shipment to
     the different orders. There are 2 ways of doing this:
     1.  Write multiple message to the same file.

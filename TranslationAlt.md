@@ -15,7 +15,7 @@ How this works:
 -   do another translation using the alt-value.
     
 Background information: [how bots determines what
-to translate](TranslationRules.md).
+to translate](TranslationRules).
 
 ### By example
 
@@ -51,7 +51,7 @@ site](http://sourceforge.net/projects/bots/files/plugins/):
     -   write/sort to multiple outgoing messages sorting for destination
         of goods
 -   Note: in this type of set-up multiple formats are outgoing, you'll
-    want to use a [composite route](RoutesComposite.md).
+    want to use a [composite route](RoutesComposite).
 
 
 ### Special Chained Translations

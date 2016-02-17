@@ -59,7 +59,7 @@ Channel filename|Description|Example filename generated
 ----------------|-----------|--------------------------
 `*` or blank    |create a unique name, no extension|`39724`
 `*.txt`         |create a unique name with .txt extension|`39724.txt`
-`{botskey}.txt` |use incoming [botskey](ConfigurationBotskey.md) value (eg. order number) with .txt extension. Note: {botskey} can only be used if merge is False for the messagetype|`BA7358-0.txt`
+`{botskey}.txt` |use incoming [botskey](ConfigurationBotskey) value (eg. order number) with .txt extension. Note: {botskey} can only be used if merge is False for the messagetype|`BA7358-0.txt`
 `{infile}`      |passthrough incoming filename & extension to output|`Order001.edi`
 `{infile:name}.txt`|passthrough incoming filename but change extension to .txt|`Order001.txt`
 `{editype}_{messagetype}_{datetime:%Y%m%d}_*.{infile:ext}`|use editype, messagetype, date and unique number with extension from the incoming file|`edifact_ORDERSD93AUN_20120926_39724.edi`
@@ -72,7 +72,7 @@ Channel filename|Description|Example filename generated
 ### User scripting for output filenames
 
 Bots has the capability to set output filenames with a
-[communicationscript](ChannelsScripting.md); however this requires a new
+[communicationscript](ChannelsScripting); however this requires a new
 script for each channel and is somewhat complex. Prior to version 3.0
 this was the only method available. It can still be used for difficult
 requirements (but let us know about your needs through the mailing list,

@@ -21,10 +21,10 @@ Note: the errors bots gives for incoming edi-files are quite accurate;-))
     > is fastest, but if errors gives probably strange error-messages).
 
 -   if wished, use extended errors: parameter 'debug' in
-    [bots.ini](StartConfigurationFiles.md); gives information about the
+    [bots.ini](StartConfigurationFiles); gives information about the
     place in the code where the error occurred.
 -   logging. Logging can be found in botssys/logging. Parameters in
-    [bots.ini](StartConfigurationFiles.md) can be set to get more debug
+    [bots.ini](StartConfigurationFiles) can be set to get more debug
     information:
     -   log\_file\_level: set to DEBUG to get extended information.
     -   readrecorddebug: information about the records that are read and
@@ -34,7 +34,7 @@ Note: the errors bots gives for incoming edi-files are quite accurate;-))
         (bug). Fix: in botsinit.py, line 188 should be:
         botsglobal.logmap = logging.getLogger('**engine.map**')
 -   extended log information for some communication protocols in
-    [bots.ini](StartConfigurationFiles.md): ftpdebug, smtpdebug,
+    [bots.ini](StartConfigurationFiles): ftpdebug, smtpdebug,
     pop3debug. This debug-information is on the console/command line.
 -   within a mapping script (or other user script) use 'print', output
     can be viewed on the console/command line.

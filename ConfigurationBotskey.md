@@ -17,8 +17,8 @@ Once 'botskey' is set correct for your documents, it can be used for:
     -   View all runs: *bots-monitor-\>All run-\>Document*
     -   Select/search for documents: *bots-monitor-\>Select-\>Document*
 -   Set output [file name in a
-    channel](Filenames.md) or in a
-    [communicationscript](ChannelsScripting.md)
+    channel](Filenames) or in a
+    [communicationscript](ChannelsScripting)
 
 
 ### Configure botskey
@@ -26,7 +26,7 @@ Once 'botskey' is set correct for your documents, it can be used for:
 This can be done in two ways:
 
 1.  Using QUERIES in the
-    [grammar](GrammarsIntroduction.md) of
+    [grammar](GrammarsIntroduction) of
     the incoming edi file.
 
         # Example: botskey in a simple csv grammar
@@ -41,7 +41,7 @@ This can be done in two ways:
         ]
 
 
-2.  In your [mapping script](MappingIntroduction.md).
+2.  In your [mapping script](MappingIntroduction).
 
         out.ta_info['botskey'] = inn.get({'BOTSID':'LIN','PurchaseOrderCode':None})
 

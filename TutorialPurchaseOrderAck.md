@@ -1,6 +1,6 @@
 ## Introduction 
 
-The Purchase Order Acknowledge is sent from supplier to buyer.  It confirms acceptance of the buyer's [Purchase Order](TutorialPurchaseOrder.md) along with any changes required by the supplier (for example pricing or scheduled delivery dates).
+The Purchase Order Acknowledge is sent from supplier to buyer.  It confirms acceptance of the buyer's [Purchase Order](TutorialPurchaseOrder) along with any changes required by the supplier (for example pricing or scheduled delivery dates).
 
 ### Typical PO Acknowledgement Contents
 

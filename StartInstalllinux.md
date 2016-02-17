@@ -11,7 +11,7 @@ So a standard python source code install is done.
     2.  If not: use package manager or see python web site.
 
 2.  Install dependencies/libraries
-    -   See [list of dependencies](StartInstallDependencies.md).
+    -   See [list of dependencies](StartInstallDependencies).
     -   Easiest is to use your package manager for installing.
 
 3.  Install bots

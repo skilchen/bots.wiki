@@ -179,7 +179,7 @@ installer, because it installs to the default python folder!)
 
     (bots310) D:\PythonEnv>
 
-#### Install cdecimal (optional, improves [performance](Performance.md))
+#### Install cdecimal (optional, improves [performance](Performance))
 
 This will not install/compile correctly on Windows using pip, and the
 installer is an msi (not exe) so easy\_install won't work either. You

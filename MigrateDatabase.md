@@ -1,6 +1,6 @@
 ## Migrate your data between databases
 
-If you choose to use [another database](DeploymentOtherDatabase.md) rather than SQLite, you may want to migrate some or all of your data. You may also migrate data between development and production environments. There are several approaches to this, depending on your needs.
+If you choose to use [another database](DeploymentOtherDatabase) rather than SQLite, you may want to migrate some or all of your data. You may also migrate data between development and production environments. There are several approaches to this, depending on your needs.
 
 -   Migrate all configuration and transactional data
 -   Migrate only the configuration, start fresh with transactional data
@@ -8,12 +8,12 @@ If you choose to use [another database](DeploymentOtherDatabase.md) rather than 
 
 Depending on the approach and the amount of data, several methods could be used.
 
--   Using bots [plugin](PluginIntroduction.md) mechanism (write plugin, read plugin)
+-   Using bots [plugin](PluginIntroduction) mechanism (write plugin, read plugin)
     -   Simple, good for configuration
     -   Works independently of underlying database in use
     -   Disadvantage: very slow (or fails with memory error) for large volumes of transactional or code-conversion data.
 
--   Using bots [plugin](PluginIntroduction.md) mechanism, and "editing" the plugin
+-   Using bots [plugin](PluginIntroduction) mechanism, and "editing" the plugin
     -   Plugins are just zip files, you can open them with any zip tool
     -   Use a tool that allows you to edit files within the zip and re-save them (eg. [IZArc](http://www.izarc.org/) works for this)
     -   Alternatively, unzip the whole directory structure, make your changes, then zip it again. Make sure the same structure is kept.

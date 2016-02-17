@@ -78,8 +78,8 @@ bots-engine.py --help
 		-   *bots/botssys/logging*: log file(s) for each run of bots-engine.
 		-   *bots/botssys/infile*: plugins place here example edi data
 		-   *bots/botssys/outfile*: plugins place here translated edi data
-	-	*bots/config*: [configuration files](StartConfigurationFiles.md). See
-		also [multiple environments](DeploymentMultipleEnvironments.md).
+	-	*bots/config*: [configuration files](StartConfigurationFiles). See
+		also [multiple environments](DeploymentMultipleEnvironments).
 	-	*bots/install*: contains an empty sqlite database and default
 		configuration files.
 	-	*bots/installwin*: (windows) python libraries used during installation.
@@ -90,7 +90,7 @@ bots-engine.py --help
 	-	*bots/sql*: sql files for initialising a new database.
 	-	*bots/templates*: templates for bots-webserver
 	-	*bots/templatetags*: custom template-tags for use in django.
-	-	*bots/usersys*: [user scripts](UserScriptingIntroduction.md).
+	-	*bots/usersys*: [user scripts](UserScriptingIntroduction).
 		-	*bots/usersys/charsets*: e.g. edifact uses its own character-sets.
 		-	*bots/usersys/communicationscripts*: user scripts for communication
 			(inchannel, outchannel).

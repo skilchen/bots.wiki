@@ -20,5 +20,5 @@ Information about the version is in in-house-message.
 
 ### Translate message and send a confirmation
 
-see [Confirmations/acknowledgements](Confirmations.md)
+see [Confirmations/acknowledgements](Confirmations)
 

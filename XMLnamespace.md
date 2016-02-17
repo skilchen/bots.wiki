@@ -28,7 +28,7 @@ There are several ways to deal with namespaces in Bots:
 For incoming XML files that are to be mapped into something else, you
 probably don't need the namespaces at all. In my opinion this is the
 "best" way. See [Ignore incoming XML
-namespace](RouteScriptsExample.md#Example%207:%20Preprocessing%20to_ignore/remove_XML_namespaces)
+namespace](RouteScriptsExample#Example%207:%20Preprocessing%20to_ignore/remove_XML_namespaces)
 for an example preprocessing script to achieve this.
 
 

@@ -1,7 +1,7 @@
 ## Recipe to push test-\>production (bots\>=3.0)
 
 Recipe to use a standard [directory comparison
-tool](UsefulTools.md#Compare\_and\_merge) to manage the differences in
+tool](UsefulTools#Compare\_and\_merge) to manage the differences in
 configuration between test and production: 
 
 1. 	For both environments,
